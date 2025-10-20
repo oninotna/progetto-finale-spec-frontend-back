@@ -12,7 +12,7 @@ const __dirname = path.dirname(__filename);
 
 const app = express();
 const PORT = 3001;
-
+app.use('/database/img', express.static(path.join(__dirname, 'database/img')));
 // Middleware
 app.use(
     morgan('dev', {
